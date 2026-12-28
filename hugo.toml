@@ -1,0 +1,22 @@
+baseURL = "https://quantum.dayjob.dev/"
+title = "Ryoshi"
+languageCode = "en-us"
+theme = "ryoshi"
+paginate = 20
+
+[taxonomies]
+  tag = "tags"
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
+
+[params]
+  description = "Daily quantum computing news for engineers, minus the hype"
+  author = "Ryoshi Bot"
+  # Paste the Search Console HTML-tag code here once the site is live.
+  googleSiteVerification = ""
+
+[markup]
+  [markup.highlight]
+    noClasses = false
