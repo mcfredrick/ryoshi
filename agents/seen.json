@@ -1,1 +1,204 @@
-{"urls": []}
+{
+  "urls": [
+    {
+      "url": "https://arxiv.org/abs/2612.41496",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.41727",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.41758",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.41837",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.41842",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.41856",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.41880",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.41894",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.41904",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.41936",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.41979",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.42016",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.42099",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.42128",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.42218",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.42229",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.42235",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/quantumlib/Cirq/releases/tag/v1.8.0",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/PennyLaneAI/pennylane/releases/tag/pl2_2026_q4",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/amazon-braket/amazon-braket-sdk-python/releases/tag/v1.129.0",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/Quantinuum/tket/releases/tag/v2.18.6",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/dwavesystems/dwave-ocean-sdk/releases/tag/9.7.0",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/rigetti/pyquil/releases/tag/v4.24.0",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/Developer-Y/cs-video-courses",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/QuipNetwork/quip-solver",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/Qiskit/qiskit",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/QuipNetwork/xquad",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/quantumlib/Cirq",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/PennyLaneAI/pennylane",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/qosf/awesome-quantum-software",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/tensorflow/quantum",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/qutip/qutip",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/zslucky/awesome-AI-books",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/quantumlib/OpenFermion",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/openqasm/openqasm",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/rigetti/pyquil",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/NVIDIA/cuda-quantum",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/stfc/qiskit-machine-learning",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/microsoft/qdk",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/QuantumBFS/Yao.jl",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/ProjectQ-Framework/ProjectQ",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/Continuum-AI-Corp/scuttle",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/Lumorti/Quandoom",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://blog.colelabs.dev/posts/irs-solving-part1/",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51017363",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51083345",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51042923",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51103021",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
+      "date": "2026-12-29"
+    }
+  ]
+}
